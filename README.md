@@ -1,5 +1,7 @@
 # A2 Watch Marketplace Showcase
 
+[Marketplace search and pagination](CHANGELOG.md#marketplace-search-and-pagination) now keep a shopper’s reference and brand selection intact when they open a short buying link. An exact match takes precedence over similar model numbers.
+
 The [photo framing and ready-case update](docs/releases/photo-framing-ready-cases-2026-11-25.md) adds reviewable framing, safe cutout reuse and clearer publication steps.
 
 The [high-quality watch upload update](docs/releases/watch-upload-quality-2026-11-25.md) adds stronger local compression with clear fallback behavior.

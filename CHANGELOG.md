@@ -1,3 +1,11 @@
+## Marketplace search and pagination
+
+Released on December 21, 2026.
+
+- Short buying links preserve the search text and selected brands. Shoppers can enter watch references with Persian, Arabic or Latin digits and common separators.
+- The archive gives exact references priority and keeps keyword search available when there is no exact match. The next-page link appears only when more results exist.
+- Mobile and desktop checks covered navigation and the distinction between display-only and purchasable listings. Guest checks on the live site confirmed filtered and unfiltered redirects and the archive’s canonical address.
+
 ## Seller photo appeals and identity review — 2026-11-24
 
 When a seller disputes a watch photo's background assessment, the reviewer can see the original result and record a decision for that image. Editing the description preserves the assessment. Replacing the photo starts a new review.
