@@ -1,3 +1,9 @@
+## Certificate availability review
+
+Preview, December 21, 2026. This change has not been deployed.
+
+The review build aligns item availability labels and purchase actions when a watch needs another certificate check. Synthetic examples covered both available and unavailable watches. Handling an earlier agreement that is still awaiting a deposit remains under review.
+
 ## Marketplace search and pagination
 
 Released on December 21, 2026.
