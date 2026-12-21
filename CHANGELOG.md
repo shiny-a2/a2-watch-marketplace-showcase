@@ -1,8 +1,8 @@
-## Certificate availability review
+## Certificate checks for watch purchases
 
-Preview, December 21, 2026. This change has not been deployed.
+Released on December 21, 2026.
 
-The review build aligns item availability labels and purchase actions when a watch needs another certificate check. Synthetic examples covered both available and unavailable watches. Handling an earlier agreement that is still awaiting a deposit remains under review.
+When a watch needs another certificate check, the marketplace now hides purchase actions and pauses unpaid deposits on accepted offers. The agreement stays on record. An expired payment link still requires help from support. The release checks covered public browsing and simulated payment flows.
 
 ## Marketplace search and pagination
 
