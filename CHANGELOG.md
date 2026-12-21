@@ -1,3 +1,11 @@
+## Watch detail links
+
+Released on December 21, 2026.
+
+A mistyped watch link could open a different listing. The marketplace now shows an unavailable message with a route back to the catalogue. The page has no purchase bar and asks search engines to leave it out of results. Valid older links still lead to the intended watch, including links with leading zeroes.
+
+Guest checks on the published site covered current and older links, the catalogue and watch details on mobile and desktop. They did not place an order or submit a payment.
+
 ## Certificate checks for watch purchases
 
 Released on December 21, 2026.
